@@ -1,0 +1,21 @@
+{
+  "name": "odin-project-tictactoe",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "https://www.theodinproject.com/lessons/node-path-javascript-tic-tac-toe",
+  "main": "main.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/caloyevasco/odin-project-tictactoe.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/caloyevasco/odin-project-tictactoe/issues"
+  },
+  "homepage": "https://github.com/caloyevasco/odin-project-tictactoe#readme"
+}
