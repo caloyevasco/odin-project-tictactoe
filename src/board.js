@@ -8,6 +8,10 @@ export function TicTacToeBoard(){
         ['.','.','.'],
         ['.','.','.'],
     ]
+    const getCurrentUser = () => {
+        if (curentTurn) return 'x';
+        return 'o';
+    }
     const getBoard = () => __board;
     const updateBoard = (index) => {
 
@@ -70,6 +74,6 @@ export function TicTacToeBoard(){
             return false;
         };
     }
-    return { check, getBoard, updateBoard };
+    return { check, getBoard, updateBoard, getCurrentUser};
 }
 
